@@ -19,11 +19,11 @@ redirect_from:
 
 Qinnan Hu (胡钦南 in Chinese) is a Ph.D candidate at the School of Cyber Science and Engineering, Xi’an Jiaotong University, supervised by [Prof. Zhou Su](https://ieeexplore.ieee.org/author/37085423294).
 Piror to Ph.D study, he obtained his bachelor degree from Sichuan University.
-His research interests span blockchain network security, smart contract vulnerability detection, Web3 crime forensics, and trustworthy LLM agents.
+His research interests span trustworthy LLM agents，blockchain network security, smart contract vulnerability detection, and Web3 crime forensics.
 He aspires to collaborate with innovative researchers on diverse research areas, aiming to advance secure blockchain networks and foster a trustworthy Web3 ecosystem.
 
 # 📖 Educations
-- *Aug. 2021-* : Ph.D. candidate at the school of cyber science and engineering, Xi’an Jiaotong University, Xi’an, China.
+- *Aug. 2021- now* : Ph.D. candidate at the school of cyber science and engineering, Xi’an Jiaotong University, Xi’an, China.
 - *Jul. 2019 – Sep. 2019* : Visiting student, school of computing, National University of Singapore, Singapore.
 - *Sep. 2017 - Jun. 2021* : B.Eng. in cyber science and engineering, Sichuan University, Chengdu, Sichuan, China. 
 
@@ -42,6 +42,14 @@ He aspires to collaborate with innovative researchers on diverse research areas,
 
 <!-- </div>
 </div> -->
+
+- [Enabling Regulatory Multi-Agent Collaboration: Architecture, Challenges, and Solutions](https://arxiv.org/abs/2509.09215)
+\\
+![](https://img.shields.io/badge/arXiv-blue?style=flat-square&logo=ieee&logoColor=white)
+
+  - **Qinnan Hu**, Yuntao Wang, Yuan Gao, Zhou Su, Linkang Du, Qichao Xu
+  - Preprint ArXiv:2509.09215
+  - [微信公众号中文报道](https://mp.weixin.qq.com/s/o3SxKvaaDShsnwh5sOv93Q)
 
 
 - [BlockAthena: A Scalable Approach for Long-Term Blockchain Crimes Analysis](https://ieeexplore.ieee.org/document/11500489)
