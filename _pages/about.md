@@ -43,14 +43,6 @@ He aspires to collaborate with innovative researchers on diverse research areas,
 <!-- </div>
 </div> -->
 
-- [Enabling Regulatory Multi-Agent Collaboration: Architecture, Challenges, and Solutions](https://arxiv.org/abs/2509.09215)
-\\
-![](https://img.shields.io/badge/arXiv-blue?style=flat-square&logo=ieee&logoColor=white)
-
-  - **Qinnan Hu**, Yuntao Wang, Yuan Gao, Zhou Su, Linkang Du, Qichao Xu
-  - Preprint ArXiv:2509.09215
-  - [微信公众号中文报道](https://mp.weixin.qq.com/s/o3SxKvaaDShsnwh5sOv93Q)
-
 
 - [BlockAthena: A Scalable Approach for Long-Term Blockchain Crimes Analysis](https://ieeexplore.ieee.org/document/11500489)
 \\
@@ -59,6 +51,16 @@ He aspires to collaborate with innovative researchers on diverse research areas,
   - **Qinnan Hu**, Yuntao Wang, Zhou Su, Shaolong Guo, Yuan Gao, Nan Liu, Tom H. Luan
   - IEEE Transactions on Information Forensics & Security (TIFS).
   - Top-tier journal (CCF-A) in information security
+
+
+- [Enabling Regulatory Multi-Agent Collaboration: Architecture, Challenges, and Solutions](https://arxiv.org/abs/2509.09215)
+\\
+![](https://img.shields.io/badge/arXiv-blue?style=flat-square&logo=ieee&logoColor=white)
+
+  - **Qinnan Hu**, Yuntao Wang, Yuan Gao, Zhou Su, Linkang Du, Qichao Xu
+  - Preprint ArXiv:2509.09215
+  - [微信公众号中文报道](https://mp.weixin.qq.com/s/o3SxKvaaDShsnwh5sOv93Q)
+
 
 
 - [Rethinking Online Smart Contract Diagnosis in Blockchains: A Diffusion Perspective](https://ieeexplore.ieee.org/document/11151785)
